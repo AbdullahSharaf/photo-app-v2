@@ -1,0 +1,125 @@
+html{
+    background-color: #f0f2f5;
+    display: flex;
+    max-width: 300px; 
+}
+header{
+    margin: 3px;
+    border: 4px solid #1877f2;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px #1877f2;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: #f0f2f5;
+    
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+    padding: 20px;
+    border: 2px solid lightgray ;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 2px #f0f2f5;
+    background-color: white;
+    justify-content: right;  
+}
+.grid-container {
+    display: grid;
+    border: black solid 2px;
+    border-radius: 10px;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: #f0f2f5;
+  
+}
+.label {
+    background-color: #1877f2;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    font-size: 150%;  
+    text-align: center;
+    color: white;
+    margin: 2px;
+}
+.input{
+    background-color: white;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    font-size: 150%;  
+    text-align: center;
+    color: black;
+}
+#input-file{
+    width: auto;
+    background-color: white;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    margin-left: 2px;
+    padding-top: 15px;
+    padding-left: 4px;
+    font-size: 120%;  
+    justify-content: center;
+    
+}
+#check-box-label {
+    background-color: white;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    padding-top: 30px;
+    text-align: center;
+    font-size: larger;
+    color: black;
+    margin: 2px;    
+}
+.container-1{
+    display: flex;
+    border: 2px black solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    background-color: #f0f2f5;
+    
+}
+.box-1{
+    flex: 4;
+    background-color: green;
+    font-size: medium; 
+    font-size: 150%;  
+    color: white;
+    border-radius: 10px;
+
+}
+.box-2{
+    flex: 1;
+    background-color: red;
+    font-size: medium; 
+    font-size: 150%;  
+    color: white;
+    border-radius: 10px;
+}
+
+#Registration-requirements{
+    border: solid black 2px ;
+    border-radius: 10px ;
+    background-color: #f0f2f5;
+    
+}
+
+#image-post {
+    background-color: white;
+    border: black solid 2px;
+    border-radius: 10px;
+    background-color:  #f0f2f5;
+}
+#error{
+    border: solid black 2px ;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 10px ;
+    color: white;
+    font-size: 125%;
+    background-color: #1877f2;
+    margin-bottom: 10px;
+    padding: 5px;
+    margin-left:4px;
+    margin-right:2px;
+    
+}
+
