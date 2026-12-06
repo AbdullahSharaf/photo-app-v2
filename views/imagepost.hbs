@@ -1,0 +1,86 @@
+<header class="header">
+  <h1> Image Post </h1>
+
+</header>
+
+<div id="post-container">
+  <div id="photo-container">
+
+    <section id="Tittle">
+      <h1>Title: {{currentPost.title}}</h1>
+    </section>
+    <section id="Author">
+      <h4>User: {{currentPost.username}}</h1>
+    </section>
+    <section id="Creation Time">
+      <h4>Date Created: {{currentPost.created}}</h1>
+    </section>
+    <section id="Description">
+      <p>Description: {{currentPost.description}}</p>
+    </section>
+    <section id="Image">
+      <img id="img-uploaded" src="/{{currentPost.photopath}}" alt="Image Not Found">
+    </section>
+  </div>
+
+  <div id="comment-container">
+    <div id="messages">
+      {{#each currentPost.comments}}
+      {{> comment this}}
+      {{/each}}
+    </div>
+    <label id="comment-label" for="comment">Comment Section </label>
+    <textarea id="comment-box-text" placeholder="Start Typing To Comment..."></textarea>
+    <button id="comment-box-button" placeholder="Comment"> Double Click Here to Send Comment </button>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', (event) => {
+    document.querySelectorAll('span[class=date-posted]').forEach((postedDate) => {
+      postedDate.textContent = new Date(postedDate.textContent).toLocaleString();
+    });
+  });
+
+  function addMessage(data) {
+    let template = document.createElement('template');
+    template.innerHTML =
+      `<div id="message-${data.commentId}">
+          <strong class="author-text">@${data.username}</strong>
+          <span class="date-posted">${new Date().toLocaleString()}</span>
+          <div class="comment-text">${data.comment}</div>
+    </div>`;
+    document.getElementById('messages').firstChild.before(template.content.firstChild);
+  }
+
+  document.getElementById('comment-box-button').onclick = (event) => {
+    let commentText = document.getElementById('comment-box-text').value;
+    let postId = document.location.pathname.match(/\d+/g).map(Number)[0];
+
+    if (!commentText) {
+      return;
+    }
+    let fetchOptions = {
+      method: "POST",
+      headers: {
+        "Content-Type": "Application/json"
+      },
+      body: JSON.stringify({
+        comment: commentText,
+        postId, postId
+      })
+    }
+
+    fetch('/comments/create', fetchOptions)
+      .then((response) => response.json())
+      .then((data) => {
+        if (data.code == 1) {
+          addMessage(data);
+        } else {
+          addFlashFromFrontEnd(data.message, data.status);
+        }
+      })
+      .catch(errr => console.log(err));
+  }
+
+</script>

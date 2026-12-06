@@ -1,0 +1,46 @@
+<header class="header">
+  <h1> Image Posting for Registered Users</h1>
+</header>
+<form id="postimage" class="" method="POST" enctype="multipart/form-data" action="/posts/createPost"> 
+  <fieldset class="grid-container">
+    <label class="label" for="Post tittle"> Enter Post Tittle:</label>
+    <input class="input" placeholder="Post tittle" type="text" name="title" required>
+
+    <label class="label" for="Post Description"> Enter Post Description:</label>
+    <input class="input" placeholder="Post Description" type="text" name="description" required>
+
+    <label class="label" for="Input Image"> Input Image:</label>
+    <input id="input-file" type="file" accept="image/*" name="uploadImage" required>
+  </fieldset>
+
+
+  <fieldset class="accept-policy">
+    <label class="label" for="Use Policy"> Accept Acceptable Use Policy for uploading images:</label>
+    <label id="check-box-label"><input type="checkbox" name="usepolicy" required> Yes, I accept!</Label>
+  </fieldset>
+
+  <fieldset class="submitionContainer">
+    <input class="submit" type="Submit" value="Submit">
+    <input class="cancel" type="reset" value="Rest">
+  </fieldset>
+</form>
+
+<!-- <script>
+  const _form = new document.getElementById('postimage');
+  _form.onsubmit = function (event) {
+    event.preventDefault();
+    let _body = new FormData(_form);
+
+    axios('/posts/createPost'),
+      data: _body,
+        method: 'POST',
+      })
+      .then((data) => {
+          console.log(data.data);
+
+          alert(data.data.message);
+          location.replace(data.data.redirect);
+        })
+    .catch(err => console.log(err));
+    };
+</script> -->

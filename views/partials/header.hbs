@@ -1,0 +1,24 @@
+<nav>
+    <div id="banner">
+        <p id="banner-logo">Abdullah's Photo App </p>
+        <div id="banner-bg"> 📷 </div>
+    </div>
+
+    <div id="nav">
+        <li><a href="/">Home Page</a></li>
+        {{#if logged}}
+        <li><a id= "logout-button" href="logout">Log Out</a></li>
+        {{else}}
+        <li><a href="login">Log In</a></li>
+        {{/if}}
+        <li><a href="postimage">Post Images</a></li>
+        <li><a href="registration">New Account</a></li>
+        <form class="search">
+        <label for="seaching"></label>
+        <input id="search-text" name="search-text" type="text" placeholder="Type to Search">
+        <i id="search-submit" class="fa fa-search"> Double Click </i>
+        
+        </form>
+    </div>
+    
+</nav>

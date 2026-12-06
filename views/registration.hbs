@@ -1,0 +1,45 @@
+<header>
+  <h1> Registration for Guests</h1>
+</header>
+
+<form id="form" action="/users/register" method="POST" enctype="application/x-www-form-urlencoded">
+  <div id="error"> Please Follow the Instructions bellow: </div>
+  <fieldset class="grid-container">
+
+    <label class="label" for="username">Username</label>
+    <input id="username" class="input" placeholder="Username" type="text" name="username" required>
+
+    <label class="label" for="Email"> Email:</label>
+    <input id= "email"class="input" placeholder="Email" type="email" name="email" required>
+
+
+
+    <label class="label" for="password">Password</label>
+    <input class="input" id="password" placeholder="Password" type="password" name="password" required>
+
+
+
+    <label class="label" for="confpass"> Confirm Passsword:</label>
+    <input id="confpass" class="input" placeholder="Confirm Password" type="password" name="cpassword" required>
+
+  </fieldset>
+
+  <fieldset id="Registration-requirements">
+    <legend>Registration Requirements</legend>
+    <label class="label" for="Age Requirments"> Are you 13+ years of age?</label>
+    <br>
+    <label><input type="checkbox" name="age" required> Yes, I am!</Label required>
+    <br>
+    <label class="label" for="TOS"> Accept TOS and Privacy rules:</label>
+    <br>
+    <input type="checkbox" name="age" required>
+    <a href="https://nowhere.com"> <label for="TOS Link">TOS and Privacy Rules</label>
+    </a>
+  </fieldset>
+
+  <fieldset class="submitionContainer">
+    <input class="submit" type="submit" value="Submit"></button>
+    <input class="cancel" type="reset" value="Cancel">
+  </fieldset>
+
+</form>

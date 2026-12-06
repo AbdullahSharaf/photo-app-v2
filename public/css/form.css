@@ -1,0 +1,143 @@
+html{
+    background-color: #f0f2f5; 
+}
+
+/* Bellow: css for forms */
+header{
+    border: solid #1877f2;
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: small;
+    width: 25.5rem;
+    height: 4rem;
+}
+.grid-container {
+    display: grid;
+    font-size: 15px;
+    border: #1877f2 solid 2px;
+    border-radius: 10px;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: white;
+    width: 383px;
+}
+.label {
+    background-color: #1877f2;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    font-size: 150%;  
+    text-align: center;
+    color: white;
+    margin: 2px;
+}
+.input{
+    background-color: white;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    font-size: 135%;  
+    text-align: center;
+    color: black;
+}
+#input-file{
+    width: auto;
+    background-color: white;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    margin-left: 2px;
+    padding-top: 10px;
+    padding-left: 4px;
+    padding-bottom: 6px;
+    font-size: 120%;  
+    justify-content: center; 
+}
+#check-box-label {
+    background-color: white;
+    border: solid 1px gray; 
+    border-radius: 5px; 
+    padding-top: 10px;
+    text-align: center;
+    font-size: larger;
+    color: black;
+    margin: 2px;    
+}
+.submitionContainer{
+    display: flex;
+    border: #1877f2 solid;
+    border-radius: 10px;
+    margin-top: 5px;
+    background-color:white;
+    width: 381px;
+    
+}
+.accept-policy{
+    display: flex;
+    border: #1877f2 solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    background-color:white;
+    width: 380px;
+}
+.submit{
+    flex: 4;
+    background-color: green;
+    font-size: medium; 
+    font-size: 150%;  
+    color: white;
+    border-radius: 10px;
+
+}
+.cancel{
+    flex: 1;
+    background-color: red;
+    font-size: medium; 
+    font-size: 150%;  
+    color: white;
+    border-radius: 10px;
+}
+
+#Registration-requirements{
+    border: solid #1877f2 2px ;
+    border-radius: 10px ;
+    background-color:white;
+    width: 384px;
+    
+}
+
+#post-container {
+    background-color: white;
+    border: solid 3px #1877f2;
+    border-radius: 10px;
+    padding: 1rem;
+    padding-top: .35rem;
+    padding-bottom: .35rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: "photoinfo comments";
+    height: 35rem;
+}
+
+#error{
+    border: solid #1877f2 2px ;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 10px ;
+    color: black;
+    font-size: 125%;
+    background-color: white;
+    padding: 5px;
+    margin-left:2px;
+    margin-bottom: 5px;
+    margin-right:2px;
+    width: 395px ; 
+}
+.author-text{
+    grid-area: author;
+    justify-self:start;
+    color: #1877f2;    
+}
+
+
+
+
